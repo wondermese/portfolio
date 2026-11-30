@@ -28,19 +28,19 @@ window.PROJECTS = [
     "media": [
       {
         "type": "image",
-        "src": "assets/cb1a55c8-ca41-4073-87c0-18c22b47cb52-872166c3-9bb4-4c9e-b778-e6af13e1893d.png"
+        "src": "assets/872166c3-9bb4-4c9e-b778-e6af13e1893d.png"
       },
       {
         "type": "image",
-        "src": "assets/929cd541-f907-4821-95a8-f31c52f0c11d-hf_20260609_121910_9e30222b-9862-4c89-bb60-29bf740c495a__1_.png"
+        "src": "assets/hf_20260609_121910_9e30222b-9862-4c89-bb60-29bf740c495a (1).png"
       },
       {
         "type": "image",
-        "src": "assets/8abc663c-a81f-4abe-ba7d-5c1aa02ba42f-IMG_8261.PNG"
+        "src": "assets/IMG_8261.PNG"
       },
       {
         "type": "image",
-        "src": "assets/cccfa906-caa0-4ead-aff7-f6eb16051249-IMG_8263.PNG"
+        "src": "assets/IMG_8263.PNG"
       }
     ]
   },
@@ -59,31 +59,31 @@ window.PROJECTS = [
     "media": [
       {
         "type": "image",
-        "src": "assets/5e528af3-62ee-4f2f-bda5-e0df76489102-1W3A4050.jpg"
+        "src": "assets/1W3A4050.jpg"
       },
       {
         "type": "image",
-        "src": "assets/bc5a28ab-e61b-4616-9537-77d5e085228d-1W3A4140.jpg"
+        "src": "assets/1W3A4140.jpg"
       },
       {
         "type": "image",
-        "src": "assets/90f9c37b-1828-4473-b33c-a55280b8a58c-1W3A4142.jpg"
+        "src": "assets/1W3A4142.jpg"
       },
       {
         "type": "image",
-        "src": "assets/f10022b5-7b6c-4f27-ab2f-caad4477921a-1W3A4148.jpg"
+        "src": "assets/1W3A4148.jpg"
       },
       {
         "type": "image",
-        "src": "assets/4ff1e083-4e83-4d9a-a844-f9b24334d1f9-1W3A4187.jpg"
+        "src": "assets/1W3A4187.jpg"
       },
       {
         "type": "image",
-        "src": "assets/1d6b804c-72e4-4ef2-9603-1861d829d16a-1W3A4238.jpg"
+        "src": "assets/1W3A4238.jpg"
       },
       {
         "type": "image",
-        "src": "assets/ffe0f334-ce4f-4803-b428-f32210daedb9-1W3A4248.jpg"
+        "src": "assets/1W3A4248.jpg"
       }
     ]
   },
@@ -102,47 +102,47 @@ window.PROJECTS = [
     "media": [
       {
         "type": "video",
-        "src": "assets/475654d8-8086-4a9f-99c5-4b3c604074fb-Mazal.mp4"
+        "src": "assets/Mazal.mp4"
       },
       {
         "type": "video",
-        "src": "assets/d93ac5bb-8b99-452a-aa78-e3d33cc1afae-LePraline2.mp4"
+        "src": "assets/LePraline2.mp4"
       },
       {
         "type": "video",
-        "src": "assets/a074b1f6-541f-41a1-8577-7620cc2566c7-LePraline.mp4"
+        "src": "assets/LePraline.mp4"
       },
       {
         "type": "video",
-        "src": "assets/7be89331-7ac0-48a8-82f9-a93d289044eb-Kaigang2.mp4"
+        "src": "assets/Kaigang2.mp4"
       },
       {
         "type": "video",
-        "src": "assets/d4d19bc1-383a-4b7b-8ebe-c0c6ce93f8cf-Kaigang.mp4"
+        "src": "assets/Kaigang.mp4"
       },
       {
         "type": "video",
-        "src": "assets/125bf023-2b76-4930-b56e-3ba12893c3cd-Luchy.mp4"
+        "src": "assets/Luchy.mp4"
       },
       {
         "type": "video",
-        "src": "assets/53f571e2-e7de-4d1f-ae4d-36e84bf4c407-Snob.mp4"
+        "src": "assets/Snob.mp4"
       },
       {
         "type": "video",
-        "src": "assets/6e8deb03-94bc-4641-aaca-e7356fa0ed32-snapgram.io_q2vu9pslzk4h.mp4"
+        "src": "assets/snapgram.io_q2vu9pslzk4h.mp4"
       },
       {
         "type": "video",
-        "src": "assets/1aa03241-9ba5-4b4d-8ddb-9ec84a05d620-Dromme.mp4"
+        "src": "assets/Dromme.mp4"
       },
       {
         "type": "video",
-        "src": "assets/e6af1785-8fb0-4ea9-9dc6-892d139dd73a-Religion.mp4"
+        "src": "assets/Religion.mp4"
       },
       {
         "type": "video",
-        "src": "assets/c0a482f8-edbd-4409-bff4-733b97383c84-Primo.mp4"
+        "src": "assets/Primo.mp4"
       }
     ]
   },
@@ -161,23 +161,23 @@ window.PROJECTS = [
     "media": [
       {
         "type": "image",
-        "src": "assets/301175cc-ff46-4437-a452-587b3c45de5d-1W3A3993.jpg"
+        "src": "assets/1W3A3993.jpg"
       },
       {
         "type": "image",
-        "src": "assets/255bf962-e946-47a4-923f-b6fe1ea446ee-1W3A4013.jpg"
+        "src": "assets/1W3A4013.jpg"
       },
       {
         "type": "image",
-        "src": "assets/ae3fb9ee-8fa4-4faf-ab4b-1624729d74a2-1W3A4060.jpg"
+        "src": "assets/1W3A4060.jpg"
       },
       {
         "type": "image",
-        "src": "assets/80073f1a-e5d0-45fe-ab64-e6efcc8130f0-K_perny_felv_tel__2_.png"
+        "src": "assets/Képernyőfelvétel (2).png"
       },
       {
         "type": "image",
-        "src": "assets/dd9cf80b-08bd-4b9e-becf-edbc9af5a18b-K_perny_felv_tel__5_.png"
+        "src": "assets/Képernyőfelvétel (5).png"
       }
     ]
   },
@@ -196,7 +196,7 @@ window.PROJECTS = [
     "media": [
       {
         "type": "video",
-        "src": "assets/78a6b028-b3c8-4005-8498-5fe3249a7480-day3.mp4"
+        "src": "assets/day3.mp4"
       }
     ]
   }
